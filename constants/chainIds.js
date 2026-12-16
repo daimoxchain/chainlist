@@ -223,6 +223,7 @@ export default {
   "9745": "plasma",
   "9790": "carbon",
   "10000": "smartbch",
+  "10002": "daimox",
   "10088": "gatelayer",
   "10507": "numbers",
   "11235": "haqq",
